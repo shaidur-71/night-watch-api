@@ -1,0 +1,16 @@
+# Night Watch — Contest Context
+
+## 1. Night_Watch_Problem_Statement.pdf
+RUET CSE Fest 2K27 | BYTE CITY AI Hackathon — Mission 01: Night Watch.
+Build an HTTP service exposing GET /health and POST /decide.
+Enforce strict request validation (400), compilation error handling (422),
+idempotency & stale seq (409), out-of-order seq buffering (gap_timeout_ms=1500ms),
+per-session async locking, and the 7-step money decision pipeline.
+
+## 2. Night_Watch_Rule_Language.pdf
+Defines the English rule language, operator semantics (eq, neq, gt, gte, lt, lte,
+in, not_in, contains_any, is_missing), strict JSON types (booleans are not numbers),
+Section 1.7 desk speaking conventions, and Section 2 Keyword Table (event.*, built-in facts, and f.* features).
+
+## 3. Night_Watch_Night_0.json
+Included in this repository at ./Night_Watch_Night_0.json and replayed by test_night0.py and verify_live.py.

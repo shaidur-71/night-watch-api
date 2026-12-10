@@ -51,3 +51,15 @@ pytest
 ```bash
 python verify_live.py https://<your-deployed-url>
 ```
+
+## Tech Stack & Open-Source Credits
+
+- **Language & Runtime**: Python 3
+- **Web Framework & Server**: FastAPI, Uvicorn (single worker for shared in-memory session state), Pydantic
+- **Testing & HTTP Client**: pytest, httpx
+- **Hosting**: Render (Free Web Service)
+
+## AI Tools Used
+
+- **AI Coding Assistants**: Google Antigravity, Gemini (used for architecture design, code generation, test suite creation, and debugging).
+- **Runtime AI**: The deployed API uses a deterministic natural-English rule compiler with zero external LLM API calls at runtime for guaranteed sub-second latency and reliability.

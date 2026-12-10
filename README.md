@@ -51,7 +51,3 @@ pytest
 ```bash
 python verify_live.py https://<your-deployed-url>
 ```
-
-## AI Tools Credit
-
-This project was developed with assistance from **Google Gemini** and the **Antigravity AI coding assistant** for architecture design, implementation of request validation, English rule compilation, rolling feature computation, session state machine, and automated testing.

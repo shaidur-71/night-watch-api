@@ -1,0 +1,197 @@
+Delivered-To: shaidurshanu71@gmail.com
+Received: by 2002:a17:906:c14a:b0:c55:982b:4968 with SMTP id dp10csp3148119ejc;
+        Sun, 13 Dec 2026 04:25:30 -0800 (PST)
+X-Received: by 2002:a17:903:1b4c:b0:2f0:d40a:cc21 with SMTP id d9443c01a7336-2f49a8fbaaemr29169755ad.22.1797164730100;
+        Sun, 13 Dec 2026 04:25:30 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1797164730; cv=none;
+        d=google.com; s=arc-20260327;
+        b=CLM02vG+B2YSvmy88G78eHLbHb4Wh4L94/ckSYMpmQkq0LA6G3Rh/tu9uNbqBzrGZD
+         gVLzCoXeCk1wOviytLMLTYBvQ9UZ0en8flCDXHs3A685gomQbxDMXFakPC3PsA9ZGSP+
+         DuQ+F4xYaYSQrZo7R1ScGsEr/aJaXxAeDMO9ebVAjFmlP6waEoygnHPCnApATh+dsmLv
+         d0LKBDZKRSIjRAV3nO3pvg5o9Nr+cBxcfoK5WwvDtdMazTWLvyVU2BOrNQsUmLBZEfyE
+         aww2lH3C/L4s10p7316gcGn+8wOp7XcEpdkjrTHrAPMsiU8QeV+W91qEB+owo/EQPsg2
+         95Vg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=mime-version:date:message-id:subject:reply-to:cc:to:from
+         :dkim-signature;
+        bh=VfoVBBPi7K+1Idv++qM1iGuNoPGyj2nHADt/bqk1WLA=;
+        fh=g5sCCtxZrodEtn7U2qniGt/1qoZDqZqdSk6ORcgVAbE=;
+        b=YsLbaZxSYTkfQrBBQ4Y6lTO1EM4YvVRifunbruDeruJmXhw8jpow0kYIHul//9HWDt
+         CcwLlfIubYWP9hOMg/sjKBUuSDW8mqgqO/ZtVxAPVETR9LqSG/dOkDYpOh/sELucFlYV
+         eolSes3Rj5NeRXiQQcEEZOfUKQFnnGAIFcAT4GMwUfc3VfjzRg9KvxSir8oXM3JTnUGB
+         vwADfJTOyg01vysZ7PJNrn71vJmEkX2HVEflQGcNdRTuydllS1hSuk4jcKKijGnJ1DlL
+         vcjeSFE3DaSR51yi458dDF5Q36ne9TZ/YfAKQRB9q3/83XermLcSEiAvfUfcXSzVa9cq
+         SzmQ==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@csefest.ruet.ac.bd header.s=default header.b=yZ9+Gf0y;
+       spf=pass (google.com: domain of notifications@csefest.ruet.ac.bd designates 103.157.135.180 as permitted sender) smtp.mailfrom=notifications@csefest.ruet.ac.bd;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=csefest.ruet.ac.bd
+Return-Path: <notifications@csefest.ruet.ac.bd>
+Received: from webhost.bdren.net.bd (webhost.bdren.net.bd. [103.157.135.180])
+        by mx.google.com with ESMTPS id d9443c01a7336-2f4b3b6a04esi50986005ad.129.2026.12.13.04.25.29
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Sun, 13 Dec 2026 04:25:30 -0800 (PST)
+Received-SPF: pass (google.com: domain of notifications@csefest.ruet.ac.bd designates 103.157.135.180 as permitted sender) client-ip=103.157.135.180;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@csefest.ruet.ac.bd header.s=default header.b=yZ9+Gf0y;
+       spf=pass (google.com: domain of notifications@csefest.ruet.ac.bd designates 103.157.135.180 as permitted sender) smtp.mailfrom=notifications@csefest.ruet.ac.bd;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=csefest.ruet.ac.bd
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/relaxed;
+	d=csefest.ruet.ac.bd; s=default; h=Content-Type:MIME-Version:Date:Message-ID:
+	Subject:Reply-To:Cc:To:From:Sender:Content-Transfer-Encoding:Content-ID:
+	Content-Description:Resent-Date:Resent-From:Resent-Sender:Resent-To:Resent-Cc
+	:Resent-Message-ID:In-Reply-To:References:List-Id:List-Help:List-Unsubscribe:
+	List-Unsubscribe-Post:List-Subscribe:List-Post:List-Owner:List-Archive;
+	bh=VfoVBBPi7K+1Idv++qM1iGuNoPGyj2nHADt/bqk1WLA=; b=yZ9+Gf0ycYPTopd63UFI3F28re
+	Ti0qBN4pkWtUM8RHID+hUlny9lTP9fi0K1gAzo9UlEXeCluNMa+GVey7upPb+UJQ23CUJw4pyea0Q
+	3vdJYvs/RuAKvtHmv9mFvzng7uLxBqfBJzWGq5wts3wQBrBdZXCZqbrS8BEUkYYaspBWTl9w6UTni
+	I7tkWPv/t1qgs89bjVGoZsph31vaeubVKU8fV8qAzHMNglrVDyMAqWRn6qqS2Dtp5dKhjOw2w2M/Q
+	sRL8i81N6IO5uLOBN2Q5Nqc/eh7DIKbHVObp3gaIb2ts5fNVCTlxY/MNigg0UpjuM9GtaIZu991gl
+	eyK98QlA==;
+Received: from webhost.bdren.net.bd ([103.157.135.180]:48894)
+	by webhost.bdren.net.bd with esmtpsa  (TLS1.3) tls TLS_AES_256_GCM_SHA384
+	(Exim 4.100.3)
+	(envelope-from <notifications@csefest.ruet.ac.bd>)
+	id 1xcidr-0000000ApT2-2nEv;
+	Sun, 13 Dec 2026 18:25:27 +0600
+From: RUET CSE FEST <notifications@csefest.ruet.ac.bd>
+To: nabil242-15-032@diu.edu.bd
+Cc: shaidurshanu71@gmail.com, sheikhmahirfaisal76@gmail.com,
+ islam242-15-139@diu.edu.bd
+Reply-To: csefest@cse.ruet.ac.bd
+Subject: =?UTF-8?Q?DarkMatter_qualified_for_the_AI_Hackatho?=
+ =?UTF-8?Q?n_main_contest_=E2=80=94_RCF27-HACK-SCBB?= =?UTF-8?Q?7G?=
+Message-ID: <1047f476-0296-09fa-6230-2f94b3254080@csefest.ruet.ac.bd>
+Date: Sun, 13 Dec 2026 12:25:26 +0000
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="--_NmP-b9ab1f797fbc1354-Part_1"
+X-AntiAbuse: This header was added to track abuse, please include it with any abuse report
+X-AntiAbuse: Primary Hostname - webhost.bdren.net.bd
+X-AntiAbuse: Original Domain - gmail.com
+X-AntiAbuse: Originator/Caller UID/GID - [47 12] / [47 12]
+X-AntiAbuse: Sender Address Domain - csefest.ruet.ac.bd
+X-Get-Message-Sender-Via: webhost.bdren.net.bd: authenticated_id: notifications@csefest.ruet.ac.bd
+X-Authenticated-Sender: webhost.bdren.net.bd: notifications@csefest.ruet.ac.bd
+X-Source: 
+X-Source-Args: 
+X-Source-Dir: 
+
+----_NmP-b9ab1f797fbc1354-Part_1
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+Congratulations: DarkMatter qualified for the AI Hackathon main contest
+
+Hello GAZI ATIQ ULLAH NABIL,
+
+DarkMatter qualified for the main contest. To=
+ take your place, confirm your team's details and pay the fee by the =
+deadline. Your team is confirmed as soon as the payment goes through.
+
+Main contest reference: RCF27-HACK-SCBB7G
+Fee: =E0=A7=B32,500
+Pay by: Sat, 19 Dec 2026, 11:59=C2=A0pm BST
+Main contest: Fri, 1 Jan 2027, =
+8:00=C2=A0am =E2=80=93 5:00=C2=A0pm BST
+Venue: Department of CSE, RUET, =
+Kazla, Rajshahi - 6204, Bangladesh
+
+Message from the organisers: The =
+registration portal will open from Sun, 13 Dec, 2026, 10:00 PM BST.  Click =
+the link below for the registration page: https://csefest.ruet.ac.=
+bd/register
+
+Please keep an eye on our official Facebook page and website for the latest=
+ updates and announcements.
+
+Confirm and pay: https://csefest.ruet.ac.=
+bd/registration/pay?token=3DeyJyZWdpc3RyYXRpb25JZCI6ImNteGxyeWxiejAwMXg0bWp=
+xdGRhb2dqN2QiLCJwIjoicGF5IiwiZXhwIjoxNzk3NzAzMTQzNjY2fQ.=
+K5oKuKVpb35rJaXfcelKZxW1hUMUBG8GAOaOMaNdAek
+
+If any detail is wrong, =
+contact the organisers before paying.
+
+=E2=80=94
+This email was sent =
+automatically. Please don't reply to it. For help, write to csefest@cse.=
+ruet.ac.bd.
+----_NmP-b9ab1f797fbc1354-Part_1
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<!doctype html><html><body style=3D"margin:0;background:#f6f6fa;font-family=
+:Arial,Helvetica,sans-serif;color:#11132b">
+<table role=3D"presentation" =
+width=3D"100%" cellpadding=3D"0" cellspacing=3D"0"><tr><td align=3D"center"=
+ style=3D"padding:24px 12px">
+<table role=3D"presentation" width=3D"100%" =
+style=3D"max-width:560px;background:#ffffff;border-radius:6px;border-top:6p=
+x solid #4338ca" cellpadding=3D"0" cellspacing=3D"0">
+<tr><td style=3D"padding:24px 28px 8px"><img src=3D"https://csefest.ruet.ac=
+.bd/brand/fest-logo-email.png" width=3D"108" height=3D"74" alt=3D"RUET CSE =
+FEST 2K27" style=3D"display:block;margin:0 0 16px;border:0;outline:none;tex=
+t-decoration:none;font-size:13px;color:#4b4e6b">
+<h1 style=3D"margin:0 0 =
+16px;font-size:22px;line-height:1.3">Congratulations: DarkMatter qualified =
+for the AI Hackathon main contest</h1>
+<p style=3D"margin:0 0 =
+14px;font-size:15px;line-height:1.6">Hello GAZI ATIQ ULLAH NABIL,</p><p =
+style=3D"margin:0 0 14px;font-size:15px;line-height:1.=
+6"><strong>DarkMatter</strong> qualified for the main contest. To take your=
+ place, confirm your team&#39;s details and <strong>pay the fee by the =
+deadline</strong>. Your team is confirmed as soon as the payment goes =
+through.</p>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" =
+cellspacing=3D"0" style=3D"margin:4px 0 18px;background:#f1f0fb;border-left=
+:4px solid #4338ca;border-radius:6px"><tr><td style=3D"padding:12px 16px =
+6px"><div style=3D"font-size:12px;color:#4b4e6b">Main contest =
+reference</div><div style=3D"font-size:16px;font-weight:bold;color:#11132b;=
+word-break:break-word">RCF27-HACK-SCBB7G</div></td></tr><tr><td =
+style=3D"padding:6px 16px 6px"><div style=3D"font-size:12px;color:#4b4e6b">=
+Fee</div><div style=3D"font-size:16px;font-weight:bold;color:#11132b;word-b=
+reak:break-word">=E0=A7=B32,500</div></td></tr><tr><td style=3D"padding:6px=
+ 16px 6px"><div style=3D"font-size:12px;color:#4b4e6b">Pay by</div><div =
+style=3D"font-size:16px;font-weight:bold;color:#11132b;word-break:break-wor=
+d">Sat, 19 Dec 2026, 11:59=C2=A0pm BST</div></td></tr><tr><td =
+style=3D"padding:6px 16px 6px"><div style=3D"font-size:12px;color:#4b4e6b">=
+Main contest</div><div style=3D"font-size:16px;font-weight:bold;color:#1113=
+2b;word-break:break-word">Fri, 1 Jan 2027, 8:00=C2=A0am =E2=80=93 =
+5:00=C2=A0pm BST</div></td></tr><tr><td style=3D"padding:6px 16px =
+12px"><div style=3D"font-size:12px;color:#4b4e6b">Venue</div><div =
+style=3D"font-size:16px;font-weight:bold;color:#11132b;word-break:break-wor=
+d">Department of CSE, RUET, Kazla, Rajshahi - 6204, =
+Bangladesh</div></td></tr></table>
+<p style=3D"margin:0 0 =
+14px;font-size:15px;line-height:1.6">Message from the organisers: The =
+registration portal will open from Sun, 13 Dec, 2026, 10:00 PM BST.  Click =
+the link below for the registration page: https://csefest.ruet.ac.=
+bd/register
+
+Please keep an eye on our official Facebook page and website for the latest=
+ updates and announcements.</p>
+<p style=3D"margin:22px 0"><a =
+href=3D"https://csefest.ruet.ac.bd/registration/pay?=
+token=3DeyJyZWdpc3RyYXRpb25JZCI6ImNteGxyeWxiejAwMXg0bWpxdGRhb2dqN2QiLCJwIjo=
+icGF5IiwiZXhwIjoxNzk3NzAzMTQzNjY2fQ.K5oKuKVpb35rJaXfcelKZxW1hUMUBG8GAOaOMaN=
+dAek" style=3D"background:#4338ca;color:#ffffff;text-decoration:none;paddin=
+g:12px 20px;border-radius:8px;font-weight:bold;display:inline-block">Confir=
+m and pay</a></p>
+<p style=3D"margin:0 0 14px;font-size:12px;color:#4b4e6b;=
+word-break:break-all">Or paste this link into your browser: https://csefest=
+.ruet.ac.bd/registration/pay?token=3DeyJyZWdpc3RyYXRpb25JZCI6ImNteGxyeWxiej=
+AwMXg0bWpxdGRhb2dqN2QiLCJwIjoicGF5IiwiZXhwIjoxNzk3NzAzMTQzNjY2fQ.=
+K5oKuKVpb35rJaXfcelKZxW1hUMUBG8GAOaOMaNdAek</p>
+<p style=3D"margin:18px 0 =
+0;font-size:12px;color:#4b4e6b">If any detail is wrong, contact the =
+organisers before paying.</p>
+</td></tr><tr><td style=3D"padding:16px 28px =
+24px;font-size:12px;line-height:1.6;color:#4b4e6b;border-top:1px solid =
+#e6e6ef">This email was sent automatically. Please don&#39;t reply to it. =
+For help, write to csefest@cse.ruet.ac.bd.<br>Department of Computer =
+Science and Engineering, RUET, Rajshahi</td></tr>
+</table></td></tr></table=
+></body></html>
+----_NmP-b9ab1f797fbc1354-Part_1--
